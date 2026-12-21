@@ -4904,11 +4904,13 @@ body {
    year, and the current featured work. */
 .pub-list {
     display: grid !important;
+    grid-template-columns: minmax(0, 1fr);
     gap: 18px;
 }
 
 .pub {
     --paper-accent: #2d776f;
+    width: 100%;
     position: relative;
     isolation: isolate;
     display: grid !important;
@@ -4985,6 +4987,7 @@ body {
 .pub-right {
     float: none;
     width: auto;
+    min-width: 0;
 }
 
 .pub-left > .intro-img {
@@ -5145,6 +5148,7 @@ body {
     display: inline-flex;
     align-items: center;
     gap: 5px;
+    margin-left: 0;
     padding: 0;
     background: transparent;
     color: #53647a;
@@ -5168,7 +5172,7 @@ body {
 @media screen and (max-width: 800px) {
     .pub,
     .card-container {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .pub {
@@ -5199,6 +5203,7 @@ body {
 
     .github-card .repo-link {
         font-size: 18px;
+        overflow-wrap: anywhere;
     }
 
     .github-card .meta {
