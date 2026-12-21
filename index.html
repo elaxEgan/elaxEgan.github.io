@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
   <head>
 
@@ -90,25 +90,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <header class="site-header">
 
   <div class="wrapper">
-<nav class="site-nav">
-  <a href="#" class="menu-icon">
-    <svg viewBox="0 0 18 15">
-      <path fill="#424242" d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.031C17.335,0,18,0.665,18,1.484L18,1.484z"/>
-      <path fill="#424242" d="M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0c0-0.82,0.665-1.484,1.484-1.484 h15.031C17.335,6.031,18,6.696,18,7.516L18,7.516z"/>
-      <path fill="#424242" d="M18,13.516C18,14.335,17.335,15,16.516,15H1.484C0.665,15,0,14.335,0,13.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.031C17.335,12.031,18,12.696,18,13.516L18,13.516z"/>
-    </svg>
-  </a>
-
+<nav class="site-nav" aria-label="Main navigation">
   <div class="trigger">
-    <a class="page-link" href="#bio"><b>Biography</b></a>
+    <a class="page-link" href="#bio"><b>About</b></a>
     <a class="page-link" href="#news"><b>News</b></a>
-    <a class="page-link" href="#timeline"><b>Experiences</b></a>
     <a class="page-link" href="#publications"><b>Publications</b></a>
+    <a class="page-link" href="#timeline"><b>Education</b></a>
     <a class="page-link" href="#codebase"><b>GitHub</b></a>
-    <a class="page-link" href="#awards"><b>Honors & Awards</b></a>
-    <a class="page-link" href="#academicservices"><b>Academic Services </b></a>
-    <!--<a class="page-link" href="#otherprojects">Projects</a>-->
-    <!-- Button for Posts -->
   </div>
 </nav>
   </div>
@@ -118,47 +106,35 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <canvas id="neural-canvas" aria-hidden="true"></canvas>
     <div id="profile-namecard" class="profile-wrapper wrapper-light">
       <div id="my-pic" class="profile-col profile-col-1">
-        <img id="profile-avatar" src="images/images/JianlongHe.jpeg" alt="Me" class="circle-img border-dark"/>
+        <img id="profile-avatar" src="images/images/JianlongHe.jpeg" alt="Jianlong He" class="circle-img border-dark"/>
       </div>
       <div id="my-contact" class="profile-col profile-col-2">
         <div id="my-name" class="text-grey-dark">
           Jianlong He<br>
         </div>
         <div id="my-title" class="text-grey">
-          Ph.D. Student, WHU
+          Ph.D. Student, Wuhan University
         </div>
         <div id="my-email" class="text-grey-light">
           jianlong.he [at] whu [dot] edu [dot] cn
         </div>
         <div id="my-research-line" aria-label="Research interests">
           <span class="typing-prefix">Research&nbsp;›</span>
-          <span id="typing-text"></span><span class="typing-caret" aria-hidden="true"></span>
+          <span id="typing-text">Generative Models for Remote Sensing</span><span class="typing-caret" aria-hidden="true"></span>
         </div>
 
 	</div>
         <div class="social-media">
-          <a href="https://scholar.google.com/citations?user=3WKpzJ0AAAAJ&hl=en" target="_blank" class="icon-button linkedin">
-          <i class="ai ai-google-scholar-square icon-linkedin"></i>
+          <a href="https://scholar.google.com/citations?user=3WKpzJ0AAAAJ&amp;hl=en" target="_blank" rel="noopener" class="icon-button academic" aria-label="Google Scholar" title="Google Scholar">
+            <i class="ai ai-google-scholar-square icon-academic" aria-hidden="true"></i>
             <span></span>
           </a>
-
-          <a href="https://github.com/elaxEgan" target="_blank" class="icon-button github">
-            <i class="fa fa-github icon-github"></i>
+          <a href="https://github.com/elaxEgan" target="_blank" rel="noopener" class="icon-button github" aria-label="GitHub" title="GitHub">
+            <i class="fa fa-github icon-github" aria-hidden="true"></i>
             <span></span>
           </a>
-
-          <a href="https://elaxEgan.github.io/" target="_blank" class="icon-button linkedin">
-            <i class="fa fa-linkedin icon-linkedin"></i>
-            <span></span>
-          </a>
-         
-          <a href="data/CV_of_Jianlong_He.pdf" target="_blank" class="icon-button github">
-            <i class="ai ai-cv icon-github"></i>
-            <span></span>
-          </a>
-
-          <a href="mailto:jianlong.he@whu.edu.cn" target="_blank" class="icon-button linkedin">
-            <i class="fa fa-envelope icon-linkedin"></i>
+          <a href="mailto:jianlong.he@whu.edu.cn" class="icon-button academic" aria-label="Email" title="Email">
+            <i class="fa fa-envelope icon-academic" aria-hidden="true"></i>
             <span></span>
           </a>
         </div>
@@ -225,45 +201,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="bio-body" style="overflow:hidden;">
     <p>
       I am Jianlong He <span class="chinese-name">(贺健龙)</span>, a Ph.D. student at <a href="https://www.whu.edu.cn" target="_blank">Wuhan University</a> advised by <a href="https://chaofengc.github.io/" target="_blank">Prof. Chaofeng Chen</a>.
-      I work on <span class="research-highlight">generative models</span>, <span class="research-highlight">vision-language models (VLMs)</span>, and <span class="research-highlight">AI agents</span> for remote sensing.
+      I work on <span class="research-highlight" data-topic="Generative Models for Remote Sensing">generative models</span>, <span class="research-highlight" data-topic="Vision-Language Models (VLMs)">vision-language models (VLMs)</span>, and <span class="research-highlight" data-topic="AI Agents for Remote Sensing">AI agents</span> for remote sensing.
       In <a href="uniflow-rs/">UniFlow-RS</a>, we use a single generative model for six tasks, from detecting changes in satellite images to estimating surface heights.
     </p>
     <p>
-      In June 2026, I earned my M.Eng. from <a href="https://www.jxust.edu.cn/" target="_blank" rel="noopener">Jiangxi University of Science and Technology</a>, where <a href="https://ie.jxust.edu.cn/info/1042/1795.htm" target="_blank" rel="noopener">Prof. Huilan Luo</a> supervised my research.
+      In June 2026, I earned my M.Eng. in Computer Technology from <a href="https://www.jxust.edu.cn/" target="_blank" rel="noopener">Jiangxi University of Science and Technology</a>, where <a href="https://ie.jxust.edu.cn/info/1042/1795.htm" target="_blank" rel="noopener">Prof. Huilan Luo</a> supervised my research.
       If you’d like to collaborate on generative models, VLMs, or AI agents for remote sensing, please <a href="mailto:jianlong.he@whu.edu.cn">email me</a>.
     </p>
-<div class="bio-grid">
-<div class="bio-panel">
-  <h3>
-    <i class="fa fa-star" aria-hidden="true"></i>
-    <strong>Interests</strong>
-  </h3>
-  <ul id="research-interests">
-    <li><b>Generative Models for Remote Sensing</b></li>
-    <li><b>Vision-Language Models (VLMs)</b></li>
-    <li><b>AI Agents for Remote Sensing</b></li>
-  </ul>
-</div>
-
-<div class="bio-panel">
-  <h3>
-    <i class="fa fa-graduation-cap" aria-hidden="true"></i>
-    <strong>Education</strong>
-  </h3>
-  <b>Wuhan University</b><br>
-  <ul>
-    <li>Ph.D. Student, 2026 - Present</li>
-    <li>Advisor: <a href="https://chaofengc.github.io/" target="_blank">Prof. Chaofeng Chen</a></li>
-  </ul>
-  <b>Jiangxi University of Science and Technology</b><br>
-  <ul>
-    <li>M.Eng. in Computer Technology, Sep. 2023 - Jun. 2026</li>
-    <li>Advisor: <a href="https://ie.jxust.edu.cn/info/1094/8189.htm" target="_blank">Prof. Huilan Luo</a></li>
-  </ul>
-</div>
-</div>
-
-</div>
+  </div>
 </div>
 
 <div id="news" class="news-section">
@@ -291,52 +236,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <li class="news-item">
       <time datetime="2026-06">Jun. 2026</time>
       <span class="news-emoji" aria-hidden="true">🎓</span>
-      <span><strong>[JXUST]</strong> Graduated from <a href="https://www.jxust.edu.cn/" target="_blank">Jiangxi University of Science and Technology</a> with a M.Eng. in Artificial Intelligence.</span>
+      <span><strong>[JXUST]</strong> I earned my M.Eng. in Computer Technology from <a href="https://www.jxust.edu.cn/" target="_blank" rel="noopener">Jiangxi University of Science and Technology</a>.</span>
     </li>
     <li class="news-item">
-      <time datetime="2025-9">Sep. 2025</time>
+      <time datetime="2025-09">Sep. 2025</time>
       <span class="news-emoji" aria-hidden="true">📄</span>
-      <span><strong>[JASTARS]</strong> <strong>MTPNet</strong> was accepted by <a href="https://ieeexplore.ieee.org/document/11153031" target="_blank">JASTARS</a>.</span>
+      <span><strong>[JSTARS]</strong> <strong>MTPNet</strong> was accepted by <a href="https://ieeexplore.ieee.org/document/11153031" target="_blank">JSTARS</a>.</span>
     </li>
   </ul>
-</div>
-
-<div id="timeline" class="timeline-brief">
-  <h1 class="md-heading text-left">
-    <i class="fa fa-tasks" aria-hidden="true"></i>
-    Experiences
-  </h1>
-
-    <div class="timeline-item">
-      <div class="timeline-date">
-        <img class="social-icon" src="images/wuhan-university-logo.png" alt="Wuhan University logo"/>
-        2026 - Present
-      </div>
-      <div class="timeline-title">
-        Ph.D. Student @ <a href="https://www.whu.edu.cn" target="_blank">WHU</a>
-      </div>
-      <div class="timeline-desc">
-        <div class="timeline-host">
-          Supervisor: <a href="https://chaofengc.github.io/" target="_blank">Prof. Chaofeng Chen</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="timeline-item">
-      <div class="timeline-date">
-        <img class="social-icon" src="https://www.urongda.com/images/normal/medium/jiangxi-university-of-science-and-technology-logo-1024px.png" alt="JXUST logo"/>
-        Sep. 2023 - Jun. 2026
-      </div>
-      <div class="timeline-title">
-        M.Eng. in Computer Technology @ <a href="https://www.jxust.edu.cn/" target="_blank">Jiangxi University of Science and Technology</a>
-      </div>
-      <div class="timeline-desc">
-        <div class="timeline-host">
-          Supervisor: <a href="https://ie.jxust.edu.cn/info/1094/8189.htm" target="_blank">Prof. Huilan Luo</a>
-        </div>
-      </div>
-    </div>
-
 </div>
 
 <div id="publications" class="publications">
@@ -349,9 +256,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <!-- UniFlow-RS -->
     <div class="pub pub-conference" data-selected="true" data-year="2027">
-      <div class="pub-left" data-venue="ICLR 2027">
+      <a class="pub-left" data-venue="ICLR 2027" href="uniflow-rs/assets/overview.webp" target="_blank" rel="noopener" title="Open full-size figure">
         <img class="intro-img frame" src="uniflow-rs/assets/overview.webp" loading="lazy" alt="UniFlow-RS architecture and evaluation across six remote sensing tasks">
-      </div>
+      </a>
       <div class="pub-right">
         <div class="pub-eyebrow">
           <span class="pub-kind">Conference</span>
@@ -377,9 +284,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <!-- LMWNet -->
     <div class="pub pub-journal" data-selected="true" data-year="2026">
-      <div class="pub-left" data-venue="Pattern Recognition">
+      <a class="pub-left" data-venue="Pattern Recognition" href="images/images/LMWNet.png" target="_blank" rel="noopener" title="Open full-size figure">
         <img class="intro-img frame" src="images/images/LMWNet.png" loading="lazy" alt="LMWNet architecture with wavelet refinement for salient object detection">
-      </div>
+      </a>
       <div class="pub-right">
         <div class="pub-eyebrow">
           <span class="pub-kind">Journal</span>
@@ -403,16 +310,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <!-- DarkSalNet -->
     <div class="pub pub-journal" data-selected="true" data-year="2026">
-      <div class="pub-left" data-venue="TGRS 2026">
+      <a class="pub-left" data-venue="TGRS 2026" href="images/images/DarkSalNet.jpeg" target="_blank" rel="noopener" title="Open full-size figure">
         <img class="intro-img frame" src="images/images/DarkSalNet.jpeg" alt="DarkSalNet">
-      </div>
+      </a>
       <div class="pub-right">
         <div class="pub-eyebrow">
           <span class="pub-kind">Journal</span>
           <span class="pub-rank">CCF B</span>
         </div>
         <div class="title">
-          Cross-Modal Fusion with UVI Enhancement for Salient Object  Detection in Low-Light ORSI Images
+          Cross-Modal Fusion with UVI Enhancement for Salient Object Detection in Low-Light ORSI Images
         </div>
         <div class="authors">
           <font style="font-size: 11pt;">
@@ -431,9 +338,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <!-- MTPNet -->
     <div class="pub pub-journal" data-selected="true" data-year="2025">
-      <div class="pub-left" data-venue="JASTARS 2025">
+      <a class="pub-left" data-venue="JSTARS 2025" href="images/images/MTPNet.jpeg" target="_blank" rel="noopener" title="Open full-size figure">
         <img class="intro-img frame" src="images/images/MTPNet.jpeg" alt="MTPNet">
-      </div>
+      </a>
       <div class="pub-right">
         <div class="pub-eyebrow">
           <span class="pub-kind">Journal</span>
@@ -448,7 +355,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </font>
         </div>
         <div class="publish">
-          <span class="place">JASTARS 2025</span>
+          <span class="place">JSTARS 2025</span>
         </div>
         <div class="tags">
           <a class="tag" href="https://ieeexplore.ieee.org/document/11153031" target="_blank">Paper</a>
@@ -460,6 +367,46 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
    
   </div>
 </div>
+
+<div id="timeline" class="timeline-brief">
+  <h1 class="md-heading text-left">
+    <i class="fa fa-graduation-cap" aria-hidden="true"></i>
+    Education
+  </h1>
+
+  <div class="timeline-body">
+    <div class="timeline-item">
+      <div class="timeline-date">
+        <img class="social-icon" src="images/wuhan-university-logo.png" alt="Wuhan University logo"/>
+        2026 – Present
+      </div>
+      <div class="timeline-title">
+        Ph.D. Student @ <a href="https://www.whu.edu.cn" target="_blank">Wuhan University</a>
+      </div>
+      <div class="timeline-desc">
+        <div class="timeline-host">
+          <span>Advisor</span> · <a href="https://chaofengc.github.io/" target="_blank" rel="noopener">Prof. Chaofeng Chen</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">
+        <img class="social-icon" src="https://www.urongda.com/images/normal/medium/jiangxi-university-of-science-and-technology-logo-1024px.png" alt="JXUST logo"/>
+        Sep. 2023 – Jun. 2026
+      </div>
+      <div class="timeline-title">
+        M.Eng. in Computer Technology @ <a href="https://www.jxust.edu.cn/" target="_blank">Jiangxi University of Science and Technology</a>
+      </div>
+      <div class="timeline-desc">
+        <div class="timeline-host">
+          <span>Advisor</span> · <a href="https://ie.jxust.edu.cn/info/1042/1795.htm" target="_blank" rel="noopener">Prof. Huilan Luo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
 <div id="codebase" class="bio">
   <div class="bio-body" style="overflow:hidden;">
     <h1 class="md-heading text-left">
@@ -489,16 +436,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="description">
             One generative model handles six remote sensing tasks, including change detection, height estimation, and semantic segmentation.
           </div>
-          <div class="meta">
+          <div class="meta" title="GitHub counts as of Dec 21, 2026">
             <div class="dot"></div>
             <div>Python</div>
             <a href="https://github.com/MindVision-AI/UniFlow-RS/stargazers" target="_blank" rel="noopener">
               <svg fill="currentColor" aria-hidden="true"><use href="#repo-star"></use></svg>
-              Stars <span data-count="star"></span>
+              Stars <span data-count="star">26</span>
             </a>
-            <a href="https://github.com/MindVision-AI/UniFlow-RS/network/members" target="_blank" rel="noopener">
+            <a href="https://github.com/MindVision-AI/UniFlow-RS/forks" target="_blank" rel="noopener">
               <svg fill="currentColor" aria-hidden="true"><use href="#repo-fork"></use></svg>
-              Forks <span data-count="fork"></span>
+              Forks <span data-count="fork">1</span>
             </a>
           </div>
         </div>
@@ -514,16 +461,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="description">
             A lightweight network that combines Mamba and wavelets to preserve fine object boundaries in optical remote sensing images.
           </div>
-          <div class="meta">
+          <div class="meta" title="GitHub counts as of Dec 21, 2026">
             <div class="dot"></div>
             <div>Python</div>
             <a href="https://github.com/elaxEgan/LMWNet/stargazers" target="_blank" rel="noopener">
               <svg fill="currentColor" aria-hidden="true"><use href="#repo-star"></use></svg>
-              Stars <span data-count="star"></span>
+              Stars <span data-count="star">4</span>
             </a>
-            <a href="https://github.com/elaxEgan/LMWNet/network/members" target="_blank" rel="noopener">
+            <a href="https://github.com/elaxEgan/LMWNet/forks" target="_blank" rel="noopener">
               <svg fill="currentColor" aria-hidden="true"><use href="#repo-fork"></use></svg>
-              Forks <span data-count="fork"></span>
+              Forks <span data-count="fork">0</span>
             </a>
           </div>
         </div>
@@ -539,16 +486,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="description">
             DarkSalNet combines low-light RGB images with enhanced color and intensity features to detect salient objects in dim scenes.
           </div>
-          <div class="meta">
+          <div class="meta" title="GitHub counts as of Dec 21, 2026">
             <div class="dot"></div>
             <div>Python</div>
             <a href="https://github.com/elaxEgan/DarkSalNet/stargazers" target="_blank">
               <svg fill="currentColor" aria-hidden="true"><use href="#repo-star"></use></svg>
-              Stars <span data-count="star"></span>
+              Stars <span data-count="star">6</span>
             </a>
-            <a href="https://github.com/elaxEgan/DarkSalNet/network/members" target="_blank">
+            <a href="https://github.com/elaxEgan/DarkSalNet/forks" target="_blank">
               <svg fill="currentColor" aria-hidden="true"><use href="#repo-fork"></use></svg>
-              Forks <span data-count="fork"></span>
+              Forks <span data-count="fork">0</span>
             </a>
           </div>
         </div>
@@ -564,16 +511,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="description">
             MTPNet uses task prompts and tokens to learn salient object detection and edge detection together in remote sensing images.
           </div>
-          <div class="meta">
+          <div class="meta" title="GitHub counts as of Dec 21, 2026">
             <div class="dot"></div>
             <div>Python</div>
             <a href="https://github.com/elaxEgan/MTPNet/stargazers" target="_blank">
               <svg fill="currentColor" aria-hidden="true"><use href="#repo-star"></use></svg>
-              Stars <span data-count="star"></span>
+              Stars <span data-count="star">4</span>
             </a>
-            <a href="https://github.com/elaxEgan/MTPNet/network/members" target="_blank">
+            <a href="https://github.com/elaxEgan/MTPNet/forks" target="_blank">
               <svg fill="currentColor" aria-hidden="true"><use href="#repo-fork"></use></svg>
-              Forks <span data-count="fork"></span>
+              Forks <span data-count="fork">0</span>
             </a>
           </div>
         </div>
@@ -583,51 +530,64 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 </div> <!-- /wrapper -->
 
-<!-- Auto-fetch GitHub stars/forks -->
+<!-- Keep the dated HTML counts until GitHub returns a newer pair. -->
 <script>
 (function () {
-  function formatNum(n) {
-    if (typeof n !== 'number') return '–';
-    if (n < 1000) return String(n);
-    if (n < 1000000) return (n/1000).toFixed(n % 1000 === 0 ? 0 : 1).replace(/\.0$/, '') + 'k';
-    return (n/1000000).toFixed(n % 1000000 === 0 ? 0 : 1).replace(/\.0$/, '') + 'M';
+  const ttl = 60 * 60 * 1000;
+  const snapshot = Date.parse('2026-12-21T07:07:00Z');
+
+  function valid(stats) {
+    return stats && Number.isSafeInteger(stats.stars) && stats.stars >= 0 &&
+      Number.isSafeInteger(stats.forks) && stats.forks >= 0 &&
+      Number.isFinite(stats.time) && stats.time <= Date.now();
   }
 
-  function animateCount(node, target) {
-    if (!node || typeof target !== 'number') return;
-    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reduceMotion || target === 0 || !window.requestAnimationFrame) {
-      node.textContent = formatNum(target);
-      return;
+  async function update(card) {
+    const path = card.querySelector('.repo-link').pathname;
+    const key = 'github-stats:' + path;
+    function show(stats) {
+      card.querySelector('[data-count="star"]').textContent = String(stats.stars);
+      card.querySelector('[data-count="fork"]').textContent = String(stats.forks);
+      card.querySelector('.meta').title = 'GitHub counts as of ' + new Date(stats.time).toLocaleString();
     }
-    var start = null, duration = 900;
-    function frame(ts) {
-      if (start === null) start = ts;
-      var p = Math.min((ts - start) / duration, 1);
-      var eased = 1 - Math.pow(1 - p, 3);
-      node.textContent = formatNum(Math.round(target * eased));
-      if (p < 1) requestAnimationFrame(frame);
-    }
-    requestAnimationFrame(frame);
-  }
-
-  document.querySelectorAll('#codebase .github-card').forEach(async (card) => {
-    const repo = card.querySelector('.repo-link').pathname;
-    const starNode = card.querySelector('[data-count="star"]');
-    const forkNode = card.querySelector('[data-count="fork"]');
     try {
-      const res = await fetch(`https://api.github.com/repos${repo}`);
-      if (!res.ok) return;
-      const data = await res.json();
-      animateCount(starNode, data.stargazers_count);
-      animateCount(forkNode, data.forks_count);
+      const cached = JSON.parse(localStorage.getItem(key));
+      if (valid(cached) && cached.time >= snapshot) {
+        show(cached);
+        if (Date.now() - cached.time < ttl) return;
+      }
     } catch {
-      // Keep the Stars and Forks links usable when counts are unavailable.
+      // Private browsing can disable local storage.
     }
-  });
+    try {
+      const response = await fetch('https://api.github.com/repos' + path);
+      if (!response.ok) return;
+      const data = await response.json();
+      const stats = { stars: data.stargazers_count, forks: data.forks_count, time: Date.now() };
+      if (!valid(stats)) return;
+      show(stats);
+      localStorage.setItem(key, JSON.stringify(stats));
+    } catch {
+      // Retain the last available counts and working repository links.
+    }
+  }
+
+  const projects = document.getElementById('codebase');
+  function refresh() {
+    projects.querySelectorAll('.github-card').forEach(update);
+  }
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(function (entries) {
+      if (!entries.some(entry => entry.isIntersecting)) return;
+      observer.disconnect();
+      refresh();
+    }, { rootMargin: '500px 0px' });
+    observer.observe(projects);
+  } else {
+    refresh();
+  }
 })();
 </script>
-
 
   </div>
 	
@@ -660,187 +620,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 
 
-<style>
-  .reviewer-section {
-    display: flex;
-    flex-wrap: wrap;
-    margin-top: 8px;
-  }
-
-  .reviewer-column {
-    flex: 1 1 50%;
-    box-sizing: border-box;
-    padding-right: 20px;
-    font-size: 0.85em;
-    line-height: 1.6;
-    position: relative;
-    padding-left: 1em;
-    margin-bottom: 4px;
-  }
-
-  .reviewer-column::before {
-    content: "•";
-    position: absolute;
-    left: 0;
-    color: #555;
-  }
-
-  @media (max-width: 600px) {
-    .reviewer-column {
-      flex: 1 1 100%;
-    }
-  }
-
-  .reviewer-title {
-    margin-top: 12px;
-    font-weight: bold;
-  }
-</style>
-<div class="wrapper">
-  <div id="awards" class="bio">
-    <h1 class="md-heading text-left">
-      <i class="fa fa-tasks" aria-hidden="true"></i>
-      Selected Honors & Awards
-    </h1>
-    <ul class="placeholder-list">
-      <li><em>Coming Soon...</em></li>
-    </ul>
-  </div>
-</div>
-
-<div class="wrapper">
-  <div id="academicservices" class="bio">
-    <div class="bio-body" style="overflow:hidden;">
-      <h1 class="md-heading text-left">
-        <i class="fa fa-tasks" aria-hidden="true"></i>
-        Academic Services
-      </h1>  
-      <ul class="placeholder-list">
-        <li><em>Coming Soon...</em></li>
-      </ul>
-    </div>
-  </div>
-</div>
-
-<!-- 
-<div class="wrapper">
-  <div id="academicservices" class="bio">
-    <div class="bio-body" style="overflow:hidden;">
-      <h1 class="md-heading text-left">
-        <i class="fa fa-tasks" aria-hidden="true"></i>
-        Academic Services
-      </h1>  
-
-      <div class="reviewer-title">Conference Reviewer:</div>
-      <div class="reviewer-section">
-        <div class="reviewer-column">Conference on Computer Vision and Pattern Recognition (CVPR)</div>
-        <div class="reviewer-column">International Conference on Computer Vision (ICCV)</div>
-        <div class="reviewer-column">European Conference on Computer Vision (ECCV)</div>
-        <div class="reviewer-column">Conference on Neural Information Processing Systems (NeurIPS)</div>
-        <div class="reviewer-column">International Conference on Learning Representations (ICLR)</div>
-        <div class="reviewer-column">International Conference on Machine Learning (ICML)</div>
-        <div class="reviewer-column">International Conference on Robotics and Automation (ICRA)</div>
-        <div class="reviewer-column">International Conference on Intelligent Robots and Systems (IROS)</div>
-      </div>
-
-      <div class="reviewer-title">Journal Reviewer:</div>
-      <div class="reviewer-section">
-        <div class="reviewer-column">International Journal of Computer Vision (IJCV)</div>
-        <div class="reviewer-column">Transactions on Pattern Analysis and Machine Intelligence (TPAMI)</div>
-        <div class="reviewer-column">Transactions on Neural Networks and Learning Systems (TNNLS)</div>
-        <div class="reviewer-column">Transactions on Circuits and Systems for Video Technology (TCSVT)</div>
-        <div class="reviewer-column">Transactions on Multimedia (TMM)</div>
-        <div class="reviewer-column">Robotics and Automation Letters (RA-L)</div>
-      </div>
-    </div>
-  </div>
-</div>
- 
-
-
-
-<!-- <div style="display: flex; justify-content: center; align-items: center;">
-  <div style="max-width: 400px; width: 100%;">
-    <script type="text/javascript" id="clustrmaps" src="//clustrmaps.com/map_v2.js?d=K9NLvpbM7GH1cTCvhvVlo4LW5p-d2mRZYw6UhrAFw0g&cl=ffffff&w=a"></script>
-  </div>
-</div>
-
-
-<footer class="site-footer">
-  <div class="wrapper">
-    <div class="footer-col-wrapper">
-      <div class="footer-col  footer-col-1">
-        <ul class="contact-list">
-          <li>Personal Email:</li>
-          <li><a href="mailto:">jcenaa [at] connect.ust.hk</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col  footer-col-2">
-          <a href="https://scholar.google.com/citations?user=7SKAhBwAAAAJ&hl=en" target="_blank" class="icon-button github">
-          <i class="ai ai-google-scholar-square icon-github"></i>
-            <span></span>
-          </a>
-
-          <a href="https://github.com/Jun-CEN" target="_blank" class="icon-button github">
-            <i class="fa fa-github icon-github"></i>
-            <span></span>
-          </a>
-
-          <a href="https://www.linkedin.com/in/jun-cen-45b995219/" target="_blank" class="icon-button linkedin">
-            <i class="fa fa-linkedin icon-linkedin"></i>
-            <span></span>
-          </a>
-          -->
-          <!-- <a href="work/Resume_Jun_CEN.pdf" target="_blank" class="icon-button github">
-            <i class="ai ai-cv icon-github"></i>
-            <span></span>
-          </a>
-      </div>
-	<div class="footer-col footer-col-3">
-    	<!--<a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fwillhua127.github.io&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false"/></a> -->
-	<!-- <a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?user=Lxe71v4AAAAJ&hl=en&url=https%3A%2F%2Fscholar.google.com%2Fcitations&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false"/></a>
-		<p class="text">Last updated: Aug, 2025.<br>The style of this website is borrowed from <a href='https://leoyuan.site/' target="_blank">Zeqing Yuan's</a>.</p>
-	</div> -->
-  <!-- </div>
-  </div>
-
-</footer>
-    <div class="back-to-top">Top</div>
-
-
-<script type="text/javascript">
-jQuery(document).ready(function() {
-    var offset = 220;
-    var duration = 500;
-    jQuery(window).scroll(function() {
-        if (jQuery(this).scrollTop() > offset) {
-            jQuery('.back-to-top').fadeIn(duration);
-        } else {
-            jQuery('.back-to-top').fadeOut(duration);
-    
-        }
-    });
-    jQuery('.back-to-top').click(function(event) {
-        event.preventDefault();
-        jQuery('html, body').animate({scrollTop: 0}, duration);
-        return false;
-    })
-});
-</script>
-  </body> --> 
-
-<!--
-  <script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-
-  ga('create', 'UA-60071442-1', 'auto');
-  ga('send', 'pageview');
-</script>
--->
 <footer class="site-footer fancy-footer">
   <div class="footer-accent" aria-hidden="true"></div>
   <div class="wrapper">
@@ -859,9 +638,6 @@ jQuery(document).ready(function() {
           </a>
           <a href="https://github.com/elaxEgan" target="_blank" aria-label="GitHub" title="GitHub">
             <i class="fa fa-github"></i>
-          </a>
-          <a href="data/CV_of_Jianlong_He.pdf" target="_blank" aria-label="CV" title="Curriculum Vitae">
-            <i class="ai ai-cv"></i>
           </a>
           <a href="mailto:jianlong.he@whu.edu.cn" aria-label="Email" title="Email">
             <i class="fa fa-envelope"></i> 
@@ -902,7 +678,7 @@ jQuery(document).ready(function() {
   document.documentElement.classList.add('reveal-enabled');
 
   var sections = document.querySelectorAll(
-    '#bio, #news, #timeline, #publications, #codebase, #awards, #academicservices, .site-footer'
+    '#bio, #news, #publications, #timeline, #codebase, .site-footer'
   );
 
   sections.forEach(function (section, index) {
@@ -925,8 +701,8 @@ jQuery(document).ready(function() {
       }
     });
   }, {
-    threshold: 0.12,
-    rootMargin: '0px 0px -8% 0px'
+    threshold: 0,
+    rootMargin: '0px 0px 100px 0px'
   });
 
   sections.forEach(function (section) {
@@ -992,8 +768,8 @@ jQuery(document).ready(function() {
 
   /* ---------- Typewriter: research interests ---------- */
   var typingEl = document.getElementById('typing-text');
-  var phrases = Array.from(document.querySelectorAll('#research-interests li'), function (item) {
-    return item.textContent.trim();
+  var phrases = Array.from(document.querySelectorAll('#bio [data-topic]'), function (item) {
+    return item.dataset.topic;
   });
   if (typingEl && phrases.length) {
     if (reduceMotion) {

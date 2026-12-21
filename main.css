@@ -1354,7 +1354,7 @@ hr.soft {
     background-color: #3B5998
 }
 
-.linkedin span {
+.academic span {
     background-color: #0077B5
 }
 
@@ -1390,7 +1390,7 @@ hr.soft {
     color: #000
 }
 
-.icon-button .icon-linkedin {
+.icon-button .icon-academic {
     color: #0077B5
 }
 
@@ -1398,7 +1398,7 @@ hr.soft {
 .icon-button:hover .icon-twitter,
 .icon-button:hover .icon-facebook,
 .icon-button:hover .icon-github,
-.icon-button:hover .icon-linkedin {
+.icon-button:hover .icon-academic {
     color: white
 }
 
@@ -3026,16 +3026,27 @@ a:hover {
         display: none;
     }
 
+    .site-header {
+        min-height: 0;
+    }
+
+    .site-header .wrapper {
+        padding: 0 8px;
+    }
+
     .site-nav .trigger,
     .site-nav:hover .trigger {
         display: flex;
-        padding: 10px 0;
+        width: 100%;
+        justify-content: space-evenly;
+        gap: 0;
+        padding: 4px 0;
     }
 
     .site-nav .page-link {
-        min-height: 34px;
-        padding: 0 9px;
-        font-size: 13px;
+        min-height: 44px;
+        padding: 0 3px;
+        font-size: clamp(11px, 3.3vw, 14px);
     }
 
     .page-content {
@@ -3582,7 +3593,7 @@ body {
     .timeline-brief .timeline-item::before,
     .timeline-brief .timeline-item:nth-child(odd)::before,
     .timeline-brief .timeline-item:nth-child(even)::before {
-        left: -28px;
+        left: -30px;
     }
 }
 
@@ -3839,8 +3850,12 @@ a:hover {
 }
 
 @media screen and (max-width: 800px) {
-    .cover {
-        min-height: 560px !important;
+    #profile-cover {
+        box-sizing: border-box;
+        height: auto;
+        min-height: 0;
+        max-width: 100%;
+        padding: 22px 0;
     }
 
     .profile-wrapper {
@@ -3850,8 +3865,8 @@ a:hover {
             "info"
             "actions" !important;
         width: min(620px, calc(100% - 32px)) !important;
-        padding: 24px !important;
-        row-gap: 16px !important;
+        padding: 20px 18px 16px !important;
+        row-gap: 12px !important;
     }
 
     #my-contact,
@@ -4338,10 +4353,49 @@ html {
         height: 42px;
     }
 
-    /* Phrases wrap to two lines on narrow screens; reserve the space so the
-       namecard height does not pulse while the typewriter cycles. */
+    #profile-avatar {
+        width: 100px !important;
+    }
+
+    #my-pic::before {
+        width: 118px;
+        height: 118px;
+        margin: -59px 0 0 -59px;
+    }
+
+    #my-contact {
+        min-width: 0;
+    }
+
+    #my-name {
+        font-size: 29px !important;
+    }
+
+    #my-title {
+        font-size: clamp(13px, 4.1vw, 16px);
+    }
+
+    #my-email {
+        font-size: clamp(12px, 3.65vw, 14px);
+    }
+
     #my-research-line {
-        min-height: 48px;
+        font-size: 13px;
+        line-height: 20px;
+        min-height: 40px;
+        margin-top: 6px;
+    }
+
+    .profile-wrapper > .social-media {
+        padding-top: 12px !important;
+    }
+
+    .profile-wrapper::after {
+        display: none;
+    }
+
+    .bio, .timeline-brief, .publications, .news-section {
+        margin-bottom: 30px;
     }
 }
 
@@ -5136,6 +5190,7 @@ body {
 
 .github-card .meta {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 10px 22px;
     margin-top: auto;
@@ -5207,7 +5262,26 @@ body {
     }
 
     .github-card .meta {
-        gap: 10px 16px;
+        gap: 8px 12px;
+    }
+
+    .typing-prefix {
+        display: none;
+    }
+
+    .news-item {
+        grid-template-columns: auto 1fr !important;
+        align-items: center;
+        gap: 6px 10px !important;
+        padding: 10px 0 !important;
+    }
+
+    .news-item span:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .news-item time {
+        min-width: 0;
     }
 }
 
