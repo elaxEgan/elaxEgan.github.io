@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#3274a6"/><path d="M18 16v23c0 13 28 13 28 0V16" fill="none" stroke="white" stroke-width="7" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>UniFlow-RS</title>
+  <rect width="64" height="64" rx="15" fill="#0C2C4B"/>
+  <clipPath id="globe"><circle cx="31" cy="33" r="21"/></clipPath>
+  <g clip-path="url(#globe)">
+    <path fill="#4DE0C0" d="M7 36C25 36 29 16 45 17L42 8H7Z"/>
+    <path fill="#FFF" d="M7 42C29 42 31 20 54 23V32C36 30 33 48 16 50Z"/>
+    <path fill="#48ADFF" d="M22 56C36 50 40 37 55 37V57H22Z"/>
+  </g>
+  <circle cx="50" cy="13" r="5" fill="#FFC65A"/>
+</svg>
