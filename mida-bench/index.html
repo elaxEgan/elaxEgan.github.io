@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>From Queries to Missions | MiDA-Bench</title>
+  <meta name="description" content="MiDA-Bench evaluates how disaster agents decide which assessments to initiate from remote sensing observations. Explore six tasks, the MATER agent and results on 500 evaluation scenes.">
+  <link rel="canonical" href="https://elaxegan.github.io/mida-bench/">
+  <meta property="og:url" content="https://elaxegan.github.io/mida-bench/">
+  <meta property="og:title" content="From Queries to Missions: Learning When and What to Assess in Disaster Agents">
+  <meta property="og:description" content="MiDA-Bench evaluates how disaster agents decide which assessments to initiate from remote sensing observations.">
+  <meta property="og:image" content="https://elaxegan.github.io/mida-bench/assets/method.png">
+  <meta property="og:image:alt" content="Assessment selection and evidence gathering in MATER">
+  <meta name="citation_pdf_url" content="https://elaxegan.github.io/mida-bench/assets/paper.pdf">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="citation_title" content="From Queries to Missions: Learning When and What to Assess in Disaster Agents">
+  <meta name="citation_author" content="Jianlong He">
+  <meta name="citation_author" content="Chuanming Zhu">
+  <meta name="citation_author" content="Liang Liao">
+  <meta name="citation_author" content="Jing Xiao">
+  <meta name="citation_author" content="Yue Zhou">
+  <meta name="citation_author" content="Chaofeng Chen">
+  <link rel="icon" type="image/x-icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/mida-icon-16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/mida-icon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/mida-icon-64.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/inter.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="results.js"></script>
+  <script defer src="main.js"></script>
+  <script defer src="assets/animation-data.js"></script>
+  <script defer src="animation.js"></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="git" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.58.11.78-.24.78-.55v-2.2c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.02 1.76 2.68 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.55-.29-5.23-1.27-5.23-5.68 0-1.25.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.84 1.18 3.09 0 4.42-2.69 5.39-5.25 5.67.42.36.78 1.06.78 2.14v3.2c0 .31.2.67.79.55A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+  <symbol id="paper" viewBox="0 0 24 24"><path d="M6 2.5h8l5.5 5.6v12A1.4 1.4 0 0 1 18 21.5H6A1.5 1.5 0 0 1 4.5 20V4A1.5 1.5 0 0 1 6 2.5Zm7.5.4v5.6H19M8.5 12.4h7m-7 4.1H14"/></symbol>
+  <symbol id="braces" viewBox="0 0 24 24"><path d="M9 3H7q-2 0-2 3v3q0 3-3 3 3 0 3 3v3q0 3 2 3h2m6-18h2q2 0 2 3v3q0 3 3 3-3 0-3 3v3q0 3-2 3h-2"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M8.5 4H4v4.5M15.5 4H20v4.5M4 15.5V20h4.5m7 0H20v-4.5"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="12.5" height="13" rx="2"/><path d="M15 5V4a1.5 1.5 0 0 0-1.5-1.5h-9A1.5 1.5 0 0 0 3 4v10q0 1.5 2.5 1.5"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+</svg>
+<a class="skip" href="#abstract">Skip to abstract</a>
+<main id="overview">
+ <header class="paper">
+   <h1>From Queries to Missions: Learning <span>When and What to Assess in Disaster Agents</span></h1>
+   <div class="authors" aria-label="Authors">
+    <a href="https://openreview.net/profile?id=~Jianlong_He1">Jianlong He<sup>1</sup></a>,
+    <a href="https://openreview.net/profile?id=~Chuanming_zhu1">Chuanming Zhu<sup>1</sup></a>,
+    <a href="https://openreview.net/profile?id=~Liang_Liao3">Liang Liao<sup>2</sup></a>,
+    <a href="https://openreview.net/profile?id=~Jing_Xiao6">Jing Xiao<sup>1</sup></a>,
+    <a href="https://openreview.net/profile?id=~Yue_Zhou4">Yue Zhou<sup>3</sup></a>,
+    <a href="https://openreview.net/profile?id=~Chaofeng_Chen1" title="Corresponding author">Chaofeng Chen<sup>1,*</sup></a>
+   </div>
+   <div class="affiliations">
+    <span><sup>1</sup> Wuhan University</span>
+    <span><sup>2</sup> Xidian University</span>
+    <span><sup>3</sup> East China Normal University</span>
+   </div>
+   <div class="contact">* Corresponding author</div>
+   <nav class="resources" aria-label="Paper resources">
+    <a href="assets/paper.pdf" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#paper"/></svg>Paper</a>
+    <a href="https://github.com/MindVision-AI/MiDA-Bench-MATER"><svg aria-hidden="true"><use href="#git"/></svg>Code</a>
+    <a href="#citation"><svg aria-hidden="true"><use href="#braces"/></svg>BibTeX</a>
+   </nav>
+ </header>
+ <figure id="player" class="wrap" aria-label="MiDA-Bench interactive animation">
+  <canvas id="demo" width="1280" height="640" role="img" aria-label="Two examples of mission-driven disaster assessment. After Hurricane Harvey, MATER investigates flood extent, road impact and building damage, then checks a hospital detour. In a separate scene, it correctly stops without a tool call."></canvas>
+  <noscript><style>#demo{display:none}</style><img width="1280" height="640" class="animatedImage" src="assets/mater-demo.webp" alt="Two examples of mission-driven disaster assessment. After Hurricane Harvey, MATER investigates flood extent, road impact and building damage, then checks a hospital detour. In a separate scene, it correctly stops without a tool call."></noscript>
+  <div id="chapters" role="group" aria-label="Jump to a chapter" hidden>
+   <button data-seek="0">Observations</button><button data-seek="3.91">Task selection</button><button data-seek="8.41">Evidence</button><button data-seek="13.24">Detour</button><button data-seek="19.93">Correct stop</button>
+  </div>
+  <figcaption>The same mission calls for three assessments after Hurricane Harvey and none in the second scene.</figcaption>
+ </figure>
+ <section id="abstract" aria-labelledby="abstractTitle">
+   <h2 id="abstractTitle">Abstract</h2>
+   <div id="abstractText"><p>Existing geospatial-agent benchmarks largely evaluate how agents solve expert-specified problems. Yet the query has already determined which disaster impact warrants investigation. This leaves an upstream capability largely untested: whether an agent can identify assessments worth initiating when new observations arrive without a task-specific request. We formalize mission-driven disaster assessment, in which an agent selects a possibly empty set of assessments under a standing mission before gathering evidence and reporting findings.</p>
+   <p>We introduce <strong>MiDA-Bench</strong>, a benchmark covering six assessment types, 1,359 training scenes, and 500 evaluation scenes. It provides expert-verified initiation labels, replayable geospatial tools, and stage-wise evaluation of assessment selection, evidence acquisition, and evidence-supported reporting. Experiments on 13 general-purpose models reveal substantial challenges, with the strongest achieving 45.51% strict supported completion. We additionally present <strong>MATER</strong>, a decision-first reference agent that achieves 88.09% selection micro-F1 and 65.97% strict supported completion. By extending evaluation beyond predefined problems to autonomous assessment initiation and completion, MiDA-Bench provides a foundation for developing geospatial agents that support timely, evidence-grounded disaster response.</p></div>
+ </section>
+ <section class="wrap" id="benchmark" aria-labelledby="benchTitle">
+   <h2 id="benchTitle">MiDA-Bench</h2>
+   <p>Each scene has six labels indicating which assessments to initiate. A scene may warrant one, several, or no assessments. Select a task to see an example.</p>
+    <div id="tasks" aria-label="Assessment types" role="group"></div>
+    <div id="taskDetail">
+     <figure class="taskImage">
+      <img id="scene" src="assets/harvey-after.jpg" alt="A flooded landscape around a raised road." loading="lazy">
+      <span class="roi" aria-hidden="true"></span>
+      <div class="phase" aria-label="Observation time" role="group">
+       <button id="pre">Before</button><button id="post">After</button>
+      </div>
+      <button class="enlarge" aria-label="Enlarge observation" aria-haspopup="dialog"><svg><use href="#expand"/></svg></button>
+     </figure>
+     <div class="taskBody" aria-live="polite" aria-atomic="true">
+      <h3 id="taskTitle"></h3>
+      <p><strong>When to assess.</strong> <span id="cue"></span></p>
+      <p><strong>What to report.</strong> <span id="scope"></span></p>
+     </div>
+    </div>
+ </section>
+ <section id="method" class="wrap" aria-labelledby="methodTitle">
+   <h2 id="methodTitle">Method</h2>
+   <figure>
+  <button id="diagram" aria-label="Enlarge the MATER architecture" aria-haspopup="dialog">
+   <img src="assets/method.png" loading="lazy" alt="MATER architecture. A selector makes six decisions, then an executor uses tools and builds a report from the resulting evidence.">
+  </button>
+    <figcaption><strong>MATER.</strong> The selector reads the mission, imagery and metadata and scores all six assessments in one pass. An empty selection ends the episode. Otherwise, the executor draws on 14 geospatial tools to gather evidence, report findings and identify unresolved questions. We train the selector on scene labels and the executor on 1,099 demonstrations.</figcaption>
+   </figure>
+ </section>
+ <section class="wrap" id="results" aria-labelledby="resultsTitle">
+   <h2 id="resultsTitle">Main results</h2>
+   <p>We evaluate MATER and 13 general-purpose models on 500 scenes using the same mission and tools. Only MATER receives task-specific training.</p>
+   <table aria-label="Evaluation results in percent, sortable by metric">
+    <thead><tr>
+     <th scope="col">Model</th>
+     <th scope="col"><button data-metric="2">Trigger <span>Micro-F1</span></button></th>
+     <th scope="col"><button data-metric="3">Final</button></th>
+     <th scope="col"><button data-metric="1">SC</button></th>
+    </tr></thead>
+    <tbody id="chart"></tbody>
+   </table>
+   <div class="tableLinks"><button id="more" aria-expanded="false" aria-controls="chart">Show all 14 models</button>
+   <a href="assets/paper.pdf#page=8" target="_blank" rel="noopener">Table 1 in the paper</a></div>
+   <p class="notes">All scores are percentages. Higher is better. <strong>Trigger Micro-F1</strong> measures task selection across the six assessments. <strong>Final</strong> averages scene scores, including correct stops. <strong>Strict supported completion (SC)</strong> requires correct selection, sufficient evidence and an accurate report for each warranted assessment.</p>
+ </section>
+ <section class="wrap" id="citation" aria-labelledby="citeTitle">
+  <div class="citeTitle"><h2 id="citeTitle">BibTeX</h2><button id="copyBtn"><svg><use href="#copy"/></svg><span aria-live="polite">Copy BibTeX</span></button></div>
+  <pre><code id="bib">@misc{heQueriesToMissions,
+  title  = {From Queries to Missions: Learning When and What to Assess in Disaster Agents},
+  author = {He, Jianlong and Zhu, Chuanming and Liao, Liang and Xiao, Jing and Zhou, Yue and Chen, Chaofeng},
+  note   = {Manuscript},
+  url    = {https://github.com/MindVision-AI/MiDA-Bench-MATER}
+}</code></pre>
+ </section>
+</main>
+<footer class="wrap"><a href="https://github.com/MindVision-AI">MindVision Lab</a><a href="#overview">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a></footer>
+<dialog id="viewer" aria-labelledby="viewerTitle">
+ <div class="viewerTitle"><strong id="viewerTitle"></strong><button id="closeViewer" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+ <div class="viewBody">
+ <img id="large" alt="">
+ </div>
+</dialog>
+</body>
+</html>
